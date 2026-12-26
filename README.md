@@ -19,13 +19,13 @@ I'm a recent Computer Science graduate passionate about technology, software dev
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [AI Resume Analyzer](https://github.com/KowligiHarika/AI-Resume-Analyzer) | Resume evaluation and improvement |
-| [Automated Deployment](https://github.com/KowligiHarika/Automated-Deployment-Azure-DevOps) | CI/CD automation |
-| [IT Helpdesk Ticket System](https://github.com/KowligiHarika/IT-Helpdesk-Ticket-System-) | IT support ticket management |
-| [Cloud Resource Monitoring](https://github.com/KowligiHarika/Cloud-Resource-Monitoring-Dashboard) | Cloud resource monitoring dashboard |
-| [Sentiment Analysis](https://github.com/KowligiHarika/Sentiment-Analysis) | Machine learning-based text analysis |
+| Project | Description | Live Demo |
+|---|---|---|
+| [AI Resume Analyzer](https://github.com/KowligiHarika/AI-Resume-Analyzer) | Resume evaluation and improvement | [Main](https://ai-resume-analyzer-z7gy.onrender.com) · [Preview](https://ai-resume-analyzer-preview.onrender.com) |
+| [Automated Deployment](https://github.com/KowligiHarika/Automated-Deployment-Azure-DevOps) | CI/CD automation | [Live](https://automated-deployment-azure-devops.onrender.com) |
+| [IT Helpdesk Ticket System](https://github.com/KowligiHarika/IT-Helpdesk-Ticket-System-) | IT support ticket management | [Live](https://it-helpdesk-ticket-system-x043.onrender.com) |
+| [Cloud Resource Monitoring](https://github.com/KowligiHarika/Cloud-Resource-Monitoring-Dashboard) | Cloud resource monitoring dashboard | [Live](https://cloud-resource-monitoring-dashboard.onrender.com) |
+| [Sentiment Analysis](https://github.com/KowligiHarika/Sentiment-Analysis) | Machine learning-based text analysis | [Live](https://sentiment-analysis-demo-c102.onrender.com) |
 
 ## 📊 GitHub Activity
 
